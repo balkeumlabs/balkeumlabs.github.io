@@ -1,0 +1,27 @@
+:root { --navy: #14304a; --teal: #0f7c80; --slate: #4a5a6a; --grey: #8a96a3; --line: #dde3e8; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.55 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--navy); background: #fff; }
+main { max-width: 780px; margin: 0 auto; padding: 56px 24px 40px; }
+h1 { margin: 0; font-size: 2rem; letter-spacing: -0.01em; }
+.tag { margin: 6px 0 4px; color: var(--slate); }
+.links { margin: 0; font-size: 0.95rem; }
+a { color: var(--teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header { padding-bottom: 24px; border-bottom: 3px solid var(--teal); }
+h2 { margin: 36px 0 4px; font-size: 1.35rem; }
+h3 { margin: 28px 0 8px; font-size: 0.85rem; letter-spacing: 0.12em; color: var(--grey); }
+.note { margin: 0; font-size: 0.85rem; color: var(--grey); }
+.pubs { margin: 0; padding-left: 1.6em; }
+.pubs li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.pubs li::marker { color: var(--grey); font-size: 0.9rem; }
+.pubs li > span { display: block; }
+.title { font-weight: 600; }
+.authors { color: var(--slate); font-size: 0.95rem; }
+.venue { font-style: italic; color: var(--slate); font-size: 0.95rem; }
+.meta { margin-top: 4px; font-size: 0.85rem; }
+.meta a { margin-left: 10px; }
+.badge { display: inline-block; padding: 1px 7px; border-radius: 3px; font-size: 0.75rem; font-weight: 600; font-style: normal; }
+.badge.pub { background: var(--teal); color: #fff; }
+.badge.acc { background: var(--line); color: var(--slate); }
+footer { margin-top: 40px; font-size: 0.8rem; color: var(--grey); }
+@media (max-width: 520px) { main { padding-top: 32px; } h1 { font-size: 1.6rem; } }
